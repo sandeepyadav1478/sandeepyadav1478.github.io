@@ -1,58 +1,58 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T09:31:20.306Z",
+  "generatedAt": "2026-11-30T10:40:52.020Z",
   "sources": {
     "github": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 7,
       "consecutiveFailures": 0
     },
     "codeforces": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 4,
       "consecutiveFailures": 0
     },
     "pypi": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "huggingface": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "wakatime": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "leetcode": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "credly": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 8,
       "consecutiveFailures": 0
     },
     "rss": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "linkedin": {
       "status": "ok",
-      "lastSuccess": "2026-11-29T09:31:20.306Z",
+      "lastSuccess": "2026-11-30T10:40:52.020Z",
       "count": 8,
       "consecutiveFailures": 0
     }
@@ -64,7 +64,7 @@
       "kind": "rating",
       "title": "WakaTime all-time stats for @sandeepyadav1478",
       "url": "https://wakatime.com/@sandeepyadav1478",
-      "date": "2026-11-29T09:31:23.452Z",
+      "date": "2026-11-30T10:40:55.214Z",
       "payload": {
         "platform": "wakatime",
         "subkind": "public",
@@ -193,7 +193,7 @@
       "kind": "repo",
       "title": "sandeepyadav1478: Config files for my GitHub profile.",
       "url": "https://github.com/sandeepyadav1478/sandeepyadav1478",
-      "date": "2026-11-29T05:53:45Z",
+      "date": "2026-11-30T06:31:56Z",
       "payload": {
         "platform": "github",
         "name": "sandeepyadav1478",
@@ -295,7 +295,7 @@
       "id": "pypi:package:sqloutbox@0.6.0",
       "source": "pypi",
       "kind": "package",
-      "title": "sqloutbox 0.6.0 · 37 downloads/mo",
+      "title": "sqloutbox 0.6.0 · 34 downloads/mo",
       "url": "https://pypi.org/project/sqloutbox/0.6.0/",
       "date": "2026-06-13T12:15:48.917083Z",
       "payload": {
@@ -303,8 +303,8 @@
         "version": "0.6.0",
         "yanked": false,
         "summary": "Config-driven SQLite transactional outbox — multi-app TOML config, per-table injection control, .env/Doppler credential loading, multi-target sync daemon",
-        "monthlyDownloads": 37,
-        "weeklyDownloads": 10,
+        "monthlyDownloads": 34,
+        "weeklyDownloads": 11,
         "license": "MIT",
         "keywords": [
           "doppler",
@@ -319,6 +319,10 @@
         "isTyped": true,
         "devStatus": "Beta",
         "downloadSeries": [
+          {
+            "date": "2026-11-29",
+            "downloads": 1
+          },
           {
             "date": "2026-11-28",
             "downloads": 2
@@ -652,19 +656,19 @@
             "downloads": 3
           }
         ],
-        "totalDownloads": 530,
+        "totalDownloads": 531,
         "peakDay": {
           "date": "2026-06-13",
           "downloads": 120
         },
         "trend7d": {
-          "avg7d": 2.857142857142857,
-          "avgPrev7d": 1.8571428571428572
+          "avg7d": 1.5714285714285714,
+          "avgPrev7d": 3.142857142857143
         },
         "pythonVersions": [
           {
             "version": "null",
-            "downloads": 394
+            "downloads": 395
           },
           {
             "version": "3.13",
