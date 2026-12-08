@@ -1,58 +1,58 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T10:35:05.561Z",
+  "generatedAt": "2026-12-08T12:26:48.762Z",
   "sources": {
     "github": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
-      "count": 7,
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
+      "count": 10,
       "consecutiveFailures": 0
     },
     "codeforces": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 4,
       "consecutiveFailures": 0
     },
     "pypi": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "huggingface": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "wakatime": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "leetcode": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "credly": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 8,
       "consecutiveFailures": 0
     },
     "rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "linkedin": {
       "status": "ok",
-      "lastSuccess": "2026-12-07T10:35:05.561Z",
+      "lastSuccess": "2026-12-08T12:26:48.762Z",
       "count": 8,
       "consecutiveFailures": 0
     }
@@ -64,14 +64,14 @@
       "kind": "rating",
       "title": "WakaTime all-time stats for @sandeepyadav1478",
       "url": "https://wakatime.com/@sandeepyadav1478",
-      "date": "2026-12-07T10:35:08.362Z",
+      "date": "2026-12-08T12:26:51.537Z",
       "payload": {
         "platform": "wakatime",
         "subkind": "public",
         "categories": [
           {
             "name": "Coding",
-            "percent": 63.18
+            "percent": 63.13
           },
           {
             "name": "AI Coding",
@@ -79,11 +79,11 @@
           },
           {
             "name": "Meeting",
-            "percent": 11.74
+            "percent": 11.79
           },
           {
             "name": "Writing Docs",
-            "percent": 2.05
+            "percent": 2.04
           },
           {
             "name": "Writing Tests",
@@ -97,15 +97,15 @@
         "editors": [
           {
             "name": "VS Code",
-            "percent": 73.64
+            "percent": 73.58
           },
           {
             "name": "Claude Code",
-            "percent": 12.78
+            "percent": 12.8
           },
           {
             "name": "Google Calendar",
-            "percent": 11.74
+            "percent": 11.79
           },
           {
             "name": "PyCharm",
@@ -115,11 +115,11 @@
         "languages": [
           {
             "name": "Python",
-            "percent": 56.55
+            "percent": 56.5
           },
           {
             "name": "Other",
-            "percent": 15.04
+            "percent": 15.09
           },
           {
             "name": "Markdown",
@@ -127,7 +127,7 @@
           },
           {
             "name": "JSON",
-            "percent": 3.84
+            "percent": 3.86
           },
           {
             "name": "HTML",
@@ -169,19 +169,19 @@
         "os": [
           {
             "name": "Mac",
-            "percent": 48.54
+            "percent": 48.5
           },
           {
             "name": "Linux",
-            "percent": 27.41
+            "percent": 27.42
           },
           {
             "name": "Windows",
-            "percent": 12.3
+            "percent": 12.29
           },
           {
             "name": "Unknown OS",
-            "percent": 11.75
+            "percent": 11.79
           }
         ],
         "aiCodingPercent": 21.3
@@ -193,7 +193,7 @@
       "kind": "repo",
       "title": "sandeepyadav1478: Config files for my GitHub profile.",
       "url": "https://github.com/sandeepyadav1478/sandeepyadav1478",
-      "date": "2026-12-07T06:32:27Z",
+      "date": "2026-12-08T09:59:48Z",
       "payload": {
         "platform": "github",
         "name": "sandeepyadav1478",
@@ -213,10 +213,55 @@
       }
     },
     {
+      "id": "github:commit:9466246bcc742c4552f8d885ffbcee1ec77c239ee2fb617937e19737bb8b21cd",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/9466246bcc742c4552f8d885ffbcee1ec77c239ee2fb617937e19737bb8b21cd",
+      "date": "2026-12-07T10:38:44Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "9466246bcc742c4552f8d885ffbcee1ec77c239ee2fb617937e19737bb8b21cd",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:8eb34584326a50504c151d2f44f0a351a590199a06c9493fd70db2e6b37626cb",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/8eb34584326a50504c151d2f44f0a351a590199a06c9493fd70db2e6b37626cb",
+      "date": "2026-12-07T10:38:19Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "8eb34584326a50504c151d2f44f0a351a590199a06c9493fd70db2e6b37626cb",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:create-sandeepyadav1478/hvac-ops-ai-branch-main",
+      "source": "github",
+      "kind": "commit",
+      "title": "Created branch main in hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/tree/main",
+      "date": "2026-12-07T10:38:11Z",
+      "payload": {
+        "eventType": "branch_create",
+        "refType": "branch",
+        "ref": "main",
+        "description": "Two AI tools for HVAC operations: a multilingual WhatsApp service-ticket assistant and a nightly BTU-meter billing triage. The AI reads and  drafts; code does the rules and the maths; a person approves.",
+        "repo": "sandeepyadav1478/hvac-ops-ai"
+      }
+    },
+    {
       "id": "github:profile:sandeepyadav1478",
       "source": "github",
       "kind": "profile",
-      "title": "GitHub: 56 repos · 20 followers",
+      "title": "GitHub: 57 repos · 20 followers",
       "url": "https://github.com/sandeepyadav1478",
       "date": "2026-11-26T20:23:17Z",
       "payload": {
@@ -226,7 +271,7 @@
         "location": "New Delhi, India",
         "hireable": true,
         "followers": 20,
-        "publicRepos": 56,
+        "publicRepos": 57,
         "accountAgeYears": 9,
         "createdAt": "2017-08-23T04:02:54Z",
         "bio": "AI / Agent Engineer · Software Engineer",
@@ -295,7 +340,7 @@
       "id": "pypi:package:sqloutbox@0.6.0",
       "source": "pypi",
       "kind": "package",
-      "title": "sqloutbox 0.6.0 · 34 downloads/mo",
+      "title": "sqloutbox 0.6.0 · 35 downloads/mo",
       "url": "https://pypi.org/project/sqloutbox/0.6.0/",
       "date": "2026-06-13T12:15:48.917083Z",
       "payload": {
@@ -303,8 +348,8 @@
         "version": "0.6.0",
         "yanked": false,
         "summary": "Config-driven SQLite transactional outbox — multi-app TOML config, per-table injection control, .env/Doppler credential loading, multi-target sync daemon",
-        "monthlyDownloads": 34,
-        "weeklyDownloads": 5,
+        "monthlyDownloads": 35,
+        "weeklyDownloads": 6,
         "license": "MIT",
         "keywords": [
           "doppler",
@@ -319,6 +364,10 @@
         "isTyped": true,
         "devStatus": "Beta",
         "downloadSeries": [
+          {
+            "date": "2026-12-07",
+            "downloads": 1
+          },
           {
             "date": "2026-12-06",
             "downloads": 1
@@ -656,19 +705,19 @@
             "downloads": 2
           }
         ],
-        "totalDownloads": 491,
+        "totalDownloads": 492,
         "peakDay": {
           "date": "2026-06-13",
           "downloads": 120
         },
         "trend7d": {
-          "avg7d": 1.8571428571428572,
-          "avgPrev7d": 2.7142857142857144
+          "avg7d": 1.5714285714285714,
+          "avgPrev7d": 3
         },
         "pythonVersions": [
           {
             "version": "null",
-            "downloads": 357
+            "downloads": 358
           },
           {
             "version": "3.13",
