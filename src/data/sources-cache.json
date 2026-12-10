@@ -1,58 +1,58 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T13:46:48.149Z",
+  "generatedAt": "2026-12-10T16:01:29.836Z",
   "sources": {
     "github": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
-      "count": 14,
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
+      "count": 33,
       "consecutiveFailures": 0
     },
     "codeforces": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 4,
       "consecutiveFailures": 0
     },
     "pypi": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "huggingface": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "wakatime": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "leetcode": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "credly": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 8,
       "consecutiveFailures": 0
     },
     "rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "linkedin": {
       "status": "ok",
-      "lastSuccess": "2026-12-09T13:46:48.149Z",
+      "lastSuccess": "2026-12-10T16:01:29.836Z",
       "count": 8,
       "consecutiveFailures": 0
     }
@@ -64,22 +64,22 @@
       "kind": "rating",
       "title": "WakaTime all-time stats for @sandeepyadav1478",
       "url": "https://wakatime.com/@sandeepyadav1478",
-      "date": "2026-12-09T13:46:51.670Z",
+      "date": "2026-12-10T16:01:34.191Z",
       "payload": {
         "platform": "wakatime",
         "subkind": "public",
         "categories": [
           {
             "name": "Coding",
-            "percent": 63.03
+            "percent": 62.96
           },
           {
             "name": "AI Coding",
-            "percent": 21.41
+            "percent": 21.47
           },
           {
             "name": "Meeting",
-            "percent": 11.77
+            "percent": 11.78
           },
           {
             "name": "Writing Docs",
@@ -87,7 +87,7 @@
           },
           {
             "name": "Writing Tests",
-            "percent": 1.64
+            "percent": 1.63
           },
           {
             "name": "Browsing",
@@ -97,33 +97,33 @@
         "editors": [
           {
             "name": "VS Code",
-            "percent": 73.49
+            "percent": 73.41
           },
           {
             "name": "Claude Code",
-            "percent": 12.91
+            "percent": 12.97
           },
           {
             "name": "Google Calendar",
-            "percent": 11.77
+            "percent": 11.78
           },
           {
             "name": "PyCharm",
-            "percent": 1.35
+            "percent": 1.34
           }
         ],
         "languages": [
           {
             "name": "Python",
-            "percent": 56.44
+            "percent": 56.39
           },
           {
             "name": "Other",
-            "percent": 15.06
+            "percent": 15.07
           },
           {
             "name": "Markdown",
-            "percent": 9.5
+            "percent": 9.55
           },
           {
             "name": "JSON",
@@ -151,7 +151,7 @@
           },
           {
             "name": "Docker",
-            "percent": 0.98
+            "percent": 0.97
           },
           {
             "name": "INI",
@@ -169,22 +169,22 @@
         "os": [
           {
             "name": "Mac",
-            "percent": 48.43
+            "percent": 48.37
           },
           {
             "name": "Linux",
-            "percent": 27.52
+            "percent": 27.59
           },
           {
             "name": "Windows",
-            "percent": 12.27
+            "percent": 12.26
           },
           {
             "name": "Unknown OS",
-            "percent": 11.77
+            "percent": 11.78
           }
         ],
-        "aiCodingPercent": 21.41
+        "aiCodingPercent": 21.47
       }
     },
     {
@@ -193,7 +193,7 @@
       "kind": "repo",
       "title": "sandeepyadav1478: Config files for my GitHub profile.",
       "url": "https://github.com/sandeepyadav1478/sandeepyadav1478",
-      "date": "2026-12-09T09:57:16Z",
+      "date": "2026-12-10T13:16:10Z",
       "payload": {
         "platform": "github",
         "name": "sandeepyadav1478",
@@ -213,6 +213,66 @@
       }
     },
     {
+      "id": "github:commit:8cae04238e99138f31dd0151d0a8b56211982b636e1bd31dc017f5318fa63da6",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/8cae04238e99138f31dd0151d0a8b56211982b636e1bd31dc017f5318fa63da6",
+      "date": "2026-12-08T19:27:21Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "8cae04238e99138f31dd0151d0a8b56211982b636e1bd31dc017f5318fa63da6",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:b03c24115dd8434cd3550423b9b61a4394ad4f5e246e865776920d31a4032565",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/b03c24115dd8434cd3550423b9b61a4394ad4f5e246e865776920d31a4032565",
+      "date": "2026-12-08T19:24:03Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "b03c24115dd8434cd3550423b9b61a4394ad4f5e246e865776920d31a4032565",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:631bdb47908b82702443742fe8903be068bc14319035d531bdefb48406a7aff1",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/631bdb47908b82702443742fe8903be068bc14319035d531bdefb48406a7aff1",
+      "date": "2026-12-08T19:21:29Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "631bdb47908b82702443742fe8903be068bc14319035d531bdefb48406a7aff1",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:af596d885eda5e950945e85c5960e571064922decebb9cddde8fad67f1b8ab66",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/af596d885eda5e950945e85c5960e571064922decebb9cddde8fad67f1b8ab66",
+      "date": "2026-12-08T19:19:24Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "af596d885eda5e950945e85c5960e571064922decebb9cddde8fad67f1b8ab66",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
       "id": "github:commit:37152f7345c2219f9a59f289510886a79f44f619a5b588109412d6a8576d2ab9",
       "source": "github",
       "kind": "commit",
@@ -222,6 +282,36 @@
       "payload": {
         "repo": "sandeepyadav1478/hvac-ops-ai",
         "sha": "37152f7345c2219f9a59f289510886a79f44f619a5b588109412d6a8576d2ab9",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:ab5fe1af3b1630d83831f5f9eb22ee6da67d8a6987e30083a834a107b289ce44",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/ab5fe1af3b1630d83831f5f9eb22ee6da67d8a6987e30083a834a107b289ce44",
+      "date": "2026-12-08T18:59:18Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "ab5fe1af3b1630d83831f5f9eb22ee6da67d8a6987e30083a834a107b289ce44",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:e6a01c3057f99c4312f494262536afded74a361d05ee48f0e629b93adc1b3e4e",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/e6a01c3057f99c4312f494262536afded74a361d05ee48f0e629b93adc1b3e4e",
+      "date": "2026-12-08T18:59:00Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "e6a01c3057f99c4312f494262536afded74a361d05ee48f0e629b93adc1b3e4e",
         "branch": "main",
         "message": "",
         "visibility": "public"
@@ -243,6 +333,51 @@
       }
     },
     {
+      "id": "github:commit:e6d17797f087535081260debd7663a4ed4e06a4d97970a6e0d3a11aa4904224a",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/e6d17797f087535081260debd7663a4ed4e06a4d97970a6e0d3a11aa4904224a",
+      "date": "2026-12-08T18:46:51Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "e6d17797f087535081260debd7663a4ed4e06a4d97970a6e0d3a11aa4904224a",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:77b578e99711ff3a5fd7f0d586aaa3f46fef5eab24d6f480b6899a6d533da09f",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/77b578e99711ff3a5fd7f0d586aaa3f46fef5eab24d6f480b6899a6d533da09f",
+      "date": "2026-12-08T18:46:34Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "77b578e99711ff3a5fd7f0d586aaa3f46fef5eab24d6f480b6899a6d533da09f",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:37bc15d908c4a42f3ea6dfe5e4405955ebddf26f8950ad854f85e4b0f5f09c77",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/37bc15d908c4a42f3ea6dfe5e4405955ebddf26f8950ad854f85e4b0f5f09c77",
+      "date": "2026-12-08T18:27:46Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "37bc15d908c4a42f3ea6dfe5e4405955ebddf26f8950ad854f85e4b0f5f09c77",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
       "id": "github:commit:65283dc82badb6bded73935186385be1a3b0a4f743ede747f9501e4d8016e3ce",
       "source": "github",
       "kind": "commit",
@@ -252,6 +387,156 @@
       "payload": {
         "repo": "sandeepyadav1478/hvac-ops-ai",
         "sha": "65283dc82badb6bded73935186385be1a3b0a4f743ede747f9501e4d8016e3ce",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:8c83da545105b6904501d26c558dd0b481551ffb662178c5bc26ea7ede661887",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/8c83da545105b6904501d26c558dd0b481551ffb662178c5bc26ea7ede661887",
+      "date": "2026-12-08T18:23:37Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "8c83da545105b6904501d26c558dd0b481551ffb662178c5bc26ea7ede661887",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:55b4f246383636cb62ce8552384acc27abb962a2a8ce3a11f5c5dc8638f89cf9",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/55b4f246383636cb62ce8552384acc27abb962a2a8ce3a11f5c5dc8638f89cf9",
+      "date": "2026-12-08T18:11:12Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "55b4f246383636cb62ce8552384acc27abb962a2a8ce3a11f5c5dc8638f89cf9",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:b518eb2851563f44f9c398555fc7885e2334b3ba4a6222b34197d21dc1d19a81",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/b518eb2851563f44f9c398555fc7885e2334b3ba4a6222b34197d21dc1d19a81",
+      "date": "2026-12-08T18:11:09Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "b518eb2851563f44f9c398555fc7885e2334b3ba4a6222b34197d21dc1d19a81",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:c768a7ed36d438a2614c38b9761413207c5146dc2c3aac7f55730f595ed60a86",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/c768a7ed36d438a2614c38b9761413207c5146dc2c3aac7f55730f595ed60a86",
+      "date": "2026-12-08T18:11:05Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "c768a7ed36d438a2614c38b9761413207c5146dc2c3aac7f55730f595ed60a86",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:8c558edbd6e4a1fdaee16f7b54cc95035bfce0dc0dbc207d4044db7edfb97325",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/8c558edbd6e4a1fdaee16f7b54cc95035bfce0dc0dbc207d4044db7edfb97325",
+      "date": "2026-12-08T18:11:02Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "8c558edbd6e4a1fdaee16f7b54cc95035bfce0dc0dbc207d4044db7edfb97325",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:1095d919f3704a833491f1c6cf92a7aacd35337ae3189ab9cdf7bcd5e9414158",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/1095d919f3704a833491f1c6cf92a7aacd35337ae3189ab9cdf7bcd5e9414158",
+      "date": "2026-12-08T18:10:58Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "1095d919f3704a833491f1c6cf92a7aacd35337ae3189ab9cdf7bcd5e9414158",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:4b71fa0cdef4e011279713f8d7f73707b0d2edd8e3d4aac67960a2cd46edf2f8",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/4b71fa0cdef4e011279713f8d7f73707b0d2edd8e3d4aac67960a2cd46edf2f8",
+      "date": "2026-12-08T17:34:20Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "4b71fa0cdef4e011279713f8d7f73707b0d2edd8e3d4aac67960a2cd46edf2f8",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:5eed97c7e99fbd1e1e4adaceeb59f405c29a716fe6c2a360e88ff3ac068d169b",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/5eed97c7e99fbd1e1e4adaceeb59f405c29a716fe6c2a360e88ff3ac068d169b",
+      "date": "2026-12-08T17:29:08Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "5eed97c7e99fbd1e1e4adaceeb59f405c29a716fe6c2a360e88ff3ac068d169b",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:7c88d68534bc8033105289ca241e1621d63551196ef2485f3cc1db4b1926d720",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/7c88d68534bc8033105289ca241e1621d63551196ef2485f3cc1db4b1926d720",
+      "date": "2026-12-08T17:15:45Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "7c88d68534bc8033105289ca241e1621d63551196ef2485f3cc1db4b1926d720",
+        "branch": "main",
+        "message": "",
+        "visibility": "public"
+      }
+    },
+    {
+      "id": "github:commit:3178036d60a966fb972aa3920265c044aa0bb9332cf92465e881497df2b32712",
+      "source": "github",
+      "kind": "commit",
+      "title": "Pushed to hvac-ops-ai",
+      "url": "https://github.com/sandeepyadav1478/hvac-ops-ai/commit/3178036d60a966fb972aa3920265c044aa0bb9332cf92465e881497df2b32712",
+      "date": "2026-12-08T17:04:56Z",
+      "payload": {
+        "repo": "sandeepyadav1478/hvac-ops-ai",
+        "sha": "3178036d60a966fb972aa3920265c044aa0bb9332cf92465e881497df2b32712",
         "branch": "main",
         "message": "",
         "visibility": "public"
@@ -400,7 +685,7 @@
       "id": "pypi:package:sqloutbox@0.6.0",
       "source": "pypi",
       "kind": "package",
-      "title": "sqloutbox 0.6.0 · 35 downloads/mo",
+      "title": "sqloutbox 0.6.0 · 33 downloads/mo",
       "url": "https://pypi.org/project/sqloutbox/0.6.0/",
       "date": "2026-06-13T12:15:48.917083Z",
       "payload": {
@@ -408,7 +693,7 @@
         "version": "0.6.0",
         "yanked": false,
         "summary": "Config-driven SQLite transactional outbox — multi-app TOML config, per-table injection control, .env/Doppler credential loading, multi-target sync daemon",
-        "monthlyDownloads": 35,
+        "monthlyDownloads": 33,
         "weeklyDownloads": 3,
         "license": "MIT",
         "keywords": [
@@ -755,13 +1040,9 @@
           {
             "date": "2026-06-12",
             "downloads": 108
-          },
-          {
-            "date": "2026-06-11",
-            "downloads": 1
           }
         ],
-        "totalDownloads": 490,
+        "totalDownloads": 489,
         "peakDay": {
           "date": "2026-06-13",
           "downloads": 120
@@ -777,7 +1058,7 @@
           },
           {
             "version": "3.13",
-            "downloads": 71
+            "downloads": 70
           },
           {
             "version": "3.12",
@@ -807,7 +1088,7 @@
           },
           {
             "os": "Darwin",
-            "downloads": 16
+            "downloads": 15
           },
           {
             "os": "Windows",
