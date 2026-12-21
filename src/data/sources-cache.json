@@ -1,58 +1,58 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T07:11:56.742Z",
+  "generatedAt": "2026-12-21T07:58:15.129Z",
   "sources": {
     "github": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 37,
       "consecutiveFailures": 0
     },
     "codeforces": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 4,
       "consecutiveFailures": 0
     },
     "pypi": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "huggingface": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "wakatime": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "leetcode": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "credly": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 8,
       "consecutiveFailures": 0
     },
     "rss": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 1,
       "consecutiveFailures": 0
     },
     "linkedin": {
       "status": "ok",
-      "lastSuccess": "2026-12-20T07:11:56.742Z",
+      "lastSuccess": "2026-12-21T07:58:15.129Z",
       "count": 8,
       "consecutiveFailures": 0
     }
@@ -64,22 +64,22 @@
       "kind": "rating",
       "title": "WakaTime all-time stats for @sandeepyadav1478",
       "url": "https://wakatime.com/@sandeepyadav1478",
-      "date": "2026-12-20T07:11:59.193Z",
+      "date": "2026-12-21T07:58:17.244Z",
       "payload": {
         "platform": "wakatime",
         "subkind": "public",
         "categories": [
           {
             "name": "Coding",
-            "percent": 62.72
+            "percent": 62.69
           },
           {
             "name": "AI Coding",
-            "percent": 21.59
+            "percent": 21.63
           },
           {
             "name": "Meeting",
-            "percent": 11.92
+            "percent": 11.91
           },
           {
             "name": "Writing Docs",
@@ -97,15 +97,15 @@
         "editors": [
           {
             "name": "VS Code",
-            "percent": 73.14
+            "percent": 73.1
           },
           {
             "name": "Claude Code",
-            "percent": 13.11
+            "percent": 13.15
           },
           {
             "name": "Google Calendar",
-            "percent": 11.92
+            "percent": 11.91
           },
           {
             "name": "PyCharm",
@@ -115,11 +115,11 @@
         "languages": [
           {
             "name": "Python",
-            "percent": 56.17
+            "percent": 56.15
           },
           {
             "name": "Other",
-            "percent": 15.26
+            "percent": 15.29
           },
           {
             "name": "Markdown",
@@ -169,22 +169,22 @@
         "os": [
           {
             "name": "Mac",
-            "percent": 48.17
+            "percent": 48.15
           },
           {
             "name": "Linux",
-            "percent": 27.69
+            "percent": 27.73
           },
           {
             "name": "Windows",
-            "percent": 12.21
+            "percent": 12.2
           },
           {
             "name": "Unknown OS",
-            "percent": 11.92
+            "percent": 11.91
           }
         ],
-        "aiCodingPercent": 21.59
+        "aiCodingPercent": 21.63
       }
     },
     {
@@ -193,7 +193,7 @@
       "kind": "repo",
       "title": "sandeepyadav1478: Config files for my GitHub profile.",
       "url": "https://github.com/sandeepyadav1478/sandeepyadav1478",
-      "date": "2026-12-20T03:51:26Z",
+      "date": "2026-12-21T04:14:50Z",
       "payload": {
         "platform": "github",
         "name": "sandeepyadav1478",
@@ -218,7 +218,7 @@
       "kind": "profile",
       "title": "GitHub: 58 repos · 20 followers",
       "url": "https://github.com/sandeepyadav1478",
-      "date": "2026-12-13T15:12:06Z",
+      "date": "2026-12-20T08:34:58Z",
       "payload": {
         "platform": "github",
         "name": "Sandeep Yadav",
@@ -745,7 +745,7 @@
       "id": "pypi:package:sqloutbox@0.6.0",
       "source": "pypi",
       "kind": "package",
-      "title": "sqloutbox 0.6.0 · 43 downloads/mo",
+      "title": "sqloutbox 0.6.0",
       "url": "https://pypi.org/project/sqloutbox/0.6.0/",
       "date": "2026-06-13T12:15:48.917083Z",
       "payload": {
@@ -753,8 +753,6 @@
         "version": "0.6.0",
         "yanked": false,
         "summary": "Config-driven SQLite transactional outbox — multi-app TOML config, per-table injection control, .env/Doppler credential loading, multi-target sync daemon",
-        "monthlyDownloads": 43,
-        "weeklyDownloads": 13,
         "license": "MIT",
         "keywords": [
           "doppler",
